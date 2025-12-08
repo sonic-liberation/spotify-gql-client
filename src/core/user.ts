@@ -97,7 +97,7 @@ class SpotifyUserEndpoint {
             ],
             limit,
             offset,
-            flatten: false,
+            flatten: true,
             expandedFolders: [],
             folderUri: null,
             includeFoldersWhenFlattening: true,
